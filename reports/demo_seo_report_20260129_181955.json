@@ -1,0 +1,189 @@
+{
+  "timestamp": "2026-01-29T18:19:55.531353",
+  "website_url": "https://python.org",
+  "overall_score": 70,
+  "ai_insights": {
+    "executive_summary": "\n**SEO Performance Overview:**\n\nBased on the analysis of your website's SEO metrics, here's a comprehensive assessment:\n\n**Key Strengths:**\n- Good keyword diversity with 8 tracked keywords\n- Strong performance on branded terms like \"langchain tutorial\" (10.94% CTR)\n- Decent click-through rates on several high-impression keywords\n\n**Areas of Concern:**\n- Several technical SEO issues need immediate attention\n- Some high-impression keywords have low CTR, indicating optimization opportunities\n- Page structure and meta elements require improvement\n\n**Overall Assessment:**\nYour website shows potential but needs focused optimization efforts. The technical foundation requires strengthening, and content optimization could significantly improve organic performance.\n",
+    "keyword_insights": "\n**Keyword Strategy Analysis:**\n\n**Top Performers Analysis:**\nYour best-performing keywords like \"seo optimization\" and \"langchain tutorial\" share common success factors:\n- Clear search intent alignment\n- Strong content relevance\n- Good user engagement signals\n\n**CTR Optimization Opportunities:**\nKeywords with high impressions but low CTR (like \"machine learning\" and \"automation tools\") present immediate opportunities:\n- Optimize meta descriptions to be more compelling\n- Include power words and clear value propositions\n- Test different title tag variations\n\n**Page 2 Strategy:**\nFor keywords ranking positions 11-20, focus on:\n- Content depth and comprehensiveness\n- Internal linking improvements\n- User experience optimization\n- Featured snippet optimization\n",
+    "technical_recommendations": "\n**Technical SEO Assessment:**\n\n**Priority Issues:**\n1. **Title Tag Optimization**: Current title length needs adjustment for optimal SERP display\n2. **Meta Description**: Missing or suboptimal meta descriptions affecting click-through rates\n3. **Image Optimization**: Images lacking alt text impact accessibility and SEO\n4. **Page Speed**: Response time optimization needed for better user experience\n\n**Specific Recommendations:**\n- Implement proper heading structure (H1, H2 hierarchy)\n- Add descriptive alt text to all images\n- Optimize page load times through image compression\n- Ensure mobile-friendly responsive design\n- Implement structured data markup where applicable\n",
+    "action_plan": "\n**30-Day SEO Action Plan:**\n\n**Week 1 - Critical Fixes:**\n- Fix title tags and meta descriptions for all pages\n- Add alt text to images missing descriptions\n- Implement proper H1/H2 heading structure\n- Success Metric: Technical SEO score improvement to 80+\n\n**Week 2-3 - Content Optimization:**\n- Optimize high-impression, low-CTR keyword pages\n- Improve content for page 2 ranking keywords\n- Enhance internal linking structure\n- Success Metric: 15% improvement in average CTR\n\n**Week 4 - Performance & Monitoring:**\n- Implement page speed optimizations\n- Set up enhanced tracking and monitoring\n- Create content calendar for ongoing optimization\n- Success Metric: Page load time under 3 seconds\n\n**Key Performance Indicators:**\n- Overall SEO score increase\n- Organic click-through rate improvement\n- Average keyword position improvement\n- Technical SEO audit score enhancement\n"
+  },
+  "detailed_analysis": {
+    "timestamp": "2026-01-29T18:19:55.530682",
+    "basic_metrics_analysis": {
+      "title_analysis": {
+        "title": "Welcome to Python.org",
+        "length": 21,
+        "status": "needs_improvement",
+        "issues": [
+          "Title too short"
+        ],
+        "recommendations": [
+          "Expand title to 50-60 characters for better SEO"
+        ]
+      },
+      "meta_description_analysis": {
+        "description": "The official home of the Python Programming Language",
+        "length": 52,
+        "status": "needs_improvement",
+        "issues": [
+          "Meta description too short"
+        ],
+        "recommendations": [
+          "Expand to 150-160 characters for better SERP visibility"
+        ]
+      },
+      "content_analysis": {
+        "h1_count": 5,
+        "h2_count": 9,
+        "status": "needs_improvement",
+        "issues": [
+          "Multiple H1 tags found"
+        ],
+        "recommendations": [
+          "Use only one H1 tag per page"
+        ]
+      },
+      "technical_analysis": {
+        "images_without_alt": 0,
+        "total_images": 1,
+        "page_size_kb": 47.1904296875,
+        "response_time_ms": 299.61199999999997,
+        "status": "good",
+        "issues": [],
+        "recommendations": []
+      }
+    },
+    "search_console_analysis": {
+      "summary": {
+        "total_impressions": 5330,
+        "total_clicks": 347,
+        "average_ctr": 6.51,
+        "average_position": 4.7
+      },
+      "top_keywords": [
+        {
+          "keyword": "python tutorial",
+          "impressions": 1250,
+          "clicks": 89,
+          "position": 3.2,
+          "ctr": 7.12,
+          "url": "https://python.org",
+          "date": "2026-01-29"
+        },
+        {
+          "keyword": "seo optimization",
+          "impressions": 750,
+          "clicks": 67,
+          "position": 2.1,
+          "ctr": 8.93,
+          "url": "https://python.org",
+          "date": "2026-01-29"
+        },
+        {
+          "keyword": "web development",
+          "impressions": 980,
+          "clicks": 45,
+          "position": 5.8,
+          "ctr": 4.59,
+          "url": "https://python.org",
+          "date": "2026-01-29"
+        },
+        {
+          "keyword": "data analysis",
+          "impressions": 580,
+          "clicks": 41,
+          "position": 4.2,
+          "ctr": 7.07,
+          "url": "https://python.org",
+          "date": "2026-01-29"
+        },
+        {
+          "keyword": "langchain tutorial",
+          "impressions": 320,
+          "clicks": 35,
+          "position": 2.8,
+          "ctr": 10.94,
+          "url": "https://python.org",
+          "date": "2026-01-29"
+        }
+      ],
+      "low_ctr_opportunities": [],
+      "page2_opportunities": []
+    },
+    "chart_data": {
+      "top_clicks_data": {
+        "keywords": [
+          "python tutorial",
+          "seo optimization",
+          "web development",
+          "data analysis",
+          "langchain tutorial",
+          "api integration",
+          "machine learning",
+          "automation tools"
+        ],
+        "clicks": [
+          89,
+          67,
+          45,
+          41,
+          35,
+          28,
+          23,
+          19
+        ]
+      },
+      "top_impressions_data": {
+        "keywords": [
+          "python tutorial",
+          "web development",
+          "seo optimization",
+          "machine learning",
+          "data analysis",
+          "automation tools",
+          "api integration",
+          "langchain tutorial"
+        ],
+        "impressions": [
+          1250,
+          980,
+          750,
+          650,
+          580,
+          420,
+          380,
+          320
+        ]
+      },
+      "ctr_position_data": {
+        "positions": [
+          3.2,
+          5.8,
+          2.1,
+          8.5,
+          4.2,
+          6.7,
+          3.9,
+          2.8
+        ],
+        "ctrs": [
+          7.12,
+          4.59,
+          8.93,
+          3.54,
+          7.07,
+          4.52,
+          7.37,
+          10.94
+        ]
+      }
+    },
+    "overall_score": 70,
+    "priority_recommendations": [
+      "Expand title to 50-60 characters for better SEO",
+      "Expand to 150-160 characters for better SERP visibility",
+      "Use only one H1 tag per page"
+    ]
+  }
+}
